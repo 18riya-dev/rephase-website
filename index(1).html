@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RePhase — IPMAT Interview Prep</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -20,8 +20,8 @@
       --text-muted: #94a8c5;
       --border: rgba(255, 107, 26, 0.15);
       --card-bg: rgba(9, 22, 41, 0.85);
-      --font-head: 'Syne', sans-serif;
-      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-head: 'Inter', sans-serif;
+      --font-body: 'Inter', sans-serif;
     }
 
     html { scroll-behavior: smooth; }
@@ -54,7 +54,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 1.1rem 4rem;
+      padding: 1.1rem 6%;
       background: rgba(5, 13, 26, 0.8);
       backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--border);
@@ -77,6 +77,7 @@
       min-height: 100vh;
       display: flex;
       align-items: center;
+      justify-content: center;
       padding: 8rem 4rem 5rem;
       overflow: hidden;
     }
@@ -86,7 +87,7 @@
     .hbc2 { position: absolute; width: 400px; height: 400px; border-radius: 50%; filter: blur(90px); background: radial-gradient(circle, rgba(18,40,86,0.9) 0%, transparent 70%); bottom: 0; left: -50px; }
     .hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,107,26,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,107,26,0.04) 1px, transparent 1px); background-size: 60px 60px; }
 
-    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .hero-content { position: relative; z-index: 1; max-width: 860px; width: 100%; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; }
 
     .hero-eyebrow {
       display: inline-flex; align-items: center; gap: 0.5rem;
@@ -109,7 +110,7 @@
     h1 .accent { color: var(--orange); }
     h1 .outline { -webkit-text-stroke: 2px var(--orange); color: transparent; }
 
-    .hero-sub { font-size: 1.15rem; color: var(--text-muted); max-width: 520px; margin-bottom: 2.5rem; line-height: 1.8; animation: fadeUp 0.7s ease 0.2s both; }
+    .hero-sub { font-size: 1.15rem; color: var(--text-muted); max-width: 600px; margin-bottom: 2.5rem; line-height: 1.8; animation: fadeUp 0.7s ease 0.2s both; text-align: center; }
 
     .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.7s ease 0.3s both; }
 
@@ -133,23 +134,23 @@
     }
     .btn-secondary:hover { border-color: var(--orange); background: rgba(255,107,26,0.07); }
 
-    .hero-stat-strip { position: relative; z-index: 1; display: flex; gap: 3rem; margin-top: 4rem; animation: fadeUp 0.7s ease 0.4s both; }
+    .hero-stat-strip { position: relative; z-index: 1; display: flex; gap: 3rem; margin-top: 4rem; animation: fadeUp 0.7s ease 0.4s both; justify-content: center; flex-wrap: wrap; }
     .stat { display: flex; flex-direction: column; }
     .stat-num { font-family: var(--font-head); font-size: 2rem; font-weight: 800; color: var(--orange); }
     .stat-label { font-size: 0.82rem; color: var(--text-muted); letter-spacing: 0.5px; }
 
     /* SECTIONS */
-    section { position: relative; z-index: 1; padding: 6rem 4rem; }
+    section { position: relative; z-index: 1; padding: 6rem 6%; }
 
     .section-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--orange); margin-bottom: 0.8rem; }
     h2 { font-family: var(--font-head); font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -1px; line-height: 1.1; margin-bottom: 1rem; }
-    .section-sub { font-size: 1.05rem; color: var(--text-muted); max-width: 500px; line-height: 1.8; }
+    .section-sub { font-size: 1.05rem; color: var(--text-muted); max-width: 600px; line-height: 1.8; }
     .section-header { margin-bottom: 3.5rem; }
 
     /* ABOUT */
     #about { background: var(--navy-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
 
     .about-card {
       background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 2.5rem;
@@ -255,7 +256,7 @@
     .confirm-note p { font-size: 0.92rem; color: var(--text-muted); line-height: 1.7; }
 
     /* FOOTER */
-    footer { background: var(--navy-2); border-top: 1px solid var(--border); padding: 2.5rem 4rem; display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+    footer { background: var(--navy-2); border-top: 1px solid var(--border); padding: 2.5rem 6%; display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
     .footer-logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
     .footer-copy { font-size: 0.82rem; color: var(--text-muted); }
 
@@ -266,15 +267,52 @@
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
     /* MOBILE */
+    /* Tablet */
     @media (max-width: 900px) {
-      nav { padding: 1rem 1.5rem; }
+      nav { padding: 1rem 5%; }
       .nav-links { display: none; }
-      section { padding: 4rem 1.5rem; }
-      #hero { padding: 7rem 1.5rem 4rem; }
-      .about-grid, .steps, .panel-grid, .faq-grid { grid-template-columns: 1fr; }
+      section { padding: 4rem 5%; }
+      #hero { padding: 7rem 5% 4rem; justify-content: flex-start; }
+      .hero-content { text-align: left; align-items: flex-start; }
+      .hero-sub { text-align: left; }
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .panel-grid { grid-template-columns: 1fr 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
       .steps::before { display: none; }
-      .hero-stat-strip { gap: 1.5rem; }
-      footer { flex-direction: column; gap: 1rem; text-align: center; }
+      .hero-stat-strip { gap: 1.5rem; justify-content: flex-start; }
+      footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 5%; }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      nav { padding: 0.9rem 4%; }
+      section { padding: 3.5rem 4%; }
+      #hero { padding: 6.5rem 4% 3.5rem; }
+      .hero-content { text-align: left; align-items: flex-start; }
+      .hero-sub { font-size: 1rem; }
+      h1 { font-size: clamp(2.1rem, 9vw, 3rem); letter-spacing: -0.5px; }
+      h2 { font-size: clamp(1.7rem, 7vw, 2.4rem); }
+      .hero-eyebrow { font-size: 0.72rem; }
+      .hero-actions { flex-direction: column; width: 100%; }
+      .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
+      .hero-stat-strip { gap: 1.2rem; flex-wrap: wrap; justify-content: flex-start; }
+      .stat-num { font-size: 1.5rem; }
+      .about-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .steps { grid-template-columns: 1fr; }
+      .panel-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .pricing-card { padding: 2rem 1.5rem; }
+      .wa-numbers { flex-direction: column; align-items: center; }
+      .btn-whatsapp { width: 100%; justify-content: center; }
+      .contact-actions { flex-direction: column; align-items: center; width: 100%; }
+      .contact-actions .btn-primary { width: 100%; justify-content: center; }
+      .confirm-note { flex-direction: column; text-align: center; }
+      footer { flex-direction: column; gap: 1rem; text-align: center; padding: 1.5rem 4%; }
+      .panelist-card { padding: 2rem 1.5rem; }
+      .step { padding: 1.5rem 1.2rem; }
+      .faq-item { padding: 1.2rem; }
+      .section-sub { max-width: 100%; }
     }
   </style>
 </head>
@@ -504,9 +542,13 @@
     <p class="section-sub">Register through our Google Form or reach out directly on WhatsApp. We'll confirm your booking within 12 hours.</p>
   </div>
   <div class="contact-actions reveal">
-    <a href="https://forms.google.com/YOUR_FORM_LINK_HERE" target="_blank" class="btn-primary">
+    <a href="https://forms.gle/CFLM7pjMRjpbCktE6" target="_blank" class="btn-primary">
       <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M9 12h6m-3-3v6m-7 4h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
       Register via Google Form
+    </a>
+    <a href="mailto:reachrephase@gmail.com" class="btn-secondary">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      reachrephase@gmail.com
     </a>
   </div>
 
